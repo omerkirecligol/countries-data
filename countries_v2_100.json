@@ -1,0 +1,802 @@
+[
+  {
+    "name": "Afghanistan",
+    "alpha2Code": "AF",
+    "capital": "Kabul",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/af.png"
+  },
+  {
+    "name": "Albania",
+    "alpha2Code": "AL",
+    "capital": "Tirana",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/al.png"
+  },
+  {
+    "name": "Algeria",
+    "alpha2Code": "DZ",
+    "capital": "Algiers",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/dz.png"
+  },
+  {
+    "name": "Andorra",
+    "alpha2Code": "AD",
+    "capital": "Andorra la Vella",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ad.png"
+  },
+  {
+    "name": "Angola",
+    "alpha2Code": "AO",
+    "capital": "Luanda",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ao.png"
+  },
+  {
+    "name": "Argentina",
+    "alpha2Code": "AR",
+    "capital": "Buenos Aires",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ar.png"
+  },
+  {
+    "name": "Armenia",
+    "alpha2Code": "AM",
+    "capital": "Yerevan",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/am.png"
+  },
+  {
+    "name": "Australia",
+    "alpha2Code": "AU",
+    "capital": "Canberra",
+    "region": "Oceania",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/au.png"
+  },
+  {
+    "name": "Austria",
+    "alpha2Code": "AT",
+    "capital": "Vienna",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/at.png"
+  },
+  {
+    "name": "Azerbaijan",
+    "alpha2Code": "AZ",
+    "capital": "Baku",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/az.png"
+  },
+  {
+    "name": "Bahamas",
+    "alpha2Code": "BS",
+    "capital": "Nassau",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bs.png"
+  },
+  {
+    "name": "Bahrain",
+    "alpha2Code": "BH",
+    "capital": "Manama",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bh.png"
+  },
+  {
+    "name": "Bangladesh",
+    "alpha2Code": "BD",
+    "capital": "Dhaka",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bd.png"
+  },
+  {
+    "name": "Belarus",
+    "alpha2Code": "BY",
+    "capital": "Minsk",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/by.png"
+  },
+  {
+    "name": "Belgium",
+    "alpha2Code": "BE",
+    "capital": "Brussels",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/be.png"
+  },
+  {
+    "name": "Belize",
+    "alpha2Code": "BZ",
+    "capital": "Belmopan",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bz.png"
+  },
+  {
+    "name": "Benin",
+    "alpha2Code": "BJ",
+    "capital": "Porto-Novo",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bj.png"
+  },
+  {
+    "name": "Bhutan",
+    "alpha2Code": "BT",
+    "capital": "Thimphu",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bt.png"
+  },
+  {
+    "name": "Bolivia",
+    "alpha2Code": "BO",
+    "capital": "Sucre",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bo.png"
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "alpha2Code": "BA",
+    "capital": "Sarajevo",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ba.png"
+  },
+  {
+    "name": "Botswana",
+    "alpha2Code": "BW",
+    "capital": "Gaborone",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bw.png"
+  },
+  {
+    "name": "Brazil",
+    "alpha2Code": "BR",
+    "capital": "Brasília",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/br.png"
+  },
+  {
+    "name": "Brunei",
+    "alpha2Code": "BN",
+    "capital": "Bandar Seri Begawan",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bn.png"
+  },
+  {
+    "name": "Bulgaria",
+    "alpha2Code": "BG",
+    "capital": "Sofia",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bg.png"
+  },
+  {
+    "name": "Burkina Faso",
+    "alpha2Code": "BF",
+    "capital": "Ouagadougou",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bf.png"
+  },
+  {
+    "name": "Burundi",
+    "alpha2Code": "BI",
+    "capital": "Gitega",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/bi.png"
+  },
+  {
+    "name": "Cambodia",
+    "alpha2Code": "KH",
+    "capital": "Phnom Penh",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/kh.png"
+  },
+  {
+    "name": "Cameroon",
+    "alpha2Code": "CM",
+    "capital": "Yaoundé",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/cm.png"
+  },
+  {
+    "name": "Canada",
+    "alpha2Code": "CA",
+    "capital": "Ottawa",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ca.png"
+  },
+  {
+    "name": "Cape Verde",
+    "alpha2Code": "CV",
+    "capital": "Praia",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/cv.png"
+  },
+  {
+    "name": "Central African Republic",
+    "alpha2Code": "CF",
+    "capital": "Bangui",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/cf.png"
+  },
+  {
+    "name": "Chad",
+    "alpha2Code": "TD",
+    "capital": "N'Djamena",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/td.png"
+  },
+  {
+    "name": "Chile",
+    "alpha2Code": "CL",
+    "capital": "Santiago",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/cl.png"
+  },
+  {
+    "name": "China",
+    "alpha2Code": "CN",
+    "capital": "Beijing",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/cn.png"
+  },
+  {
+    "name": "Colombia",
+    "alpha2Code": "CO",
+    "capital": "Bogotá",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/co.png"
+  },
+  {
+    "name": "Comoros",
+    "alpha2Code": "KM",
+    "capital": "Moroni",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/km.png"
+  },
+  {
+    "name": "Costa Rica",
+    "alpha2Code": "CR",
+    "capital": "San José",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/cr.png"
+  },
+  {
+    "name": "Croatia",
+    "alpha2Code": "HR",
+    "capital": "Zagreb",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/hr.png"
+  },
+  {
+    "name": "Cuba",
+    "alpha2Code": "CU",
+    "capital": "Havana",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/cu.png"
+  },
+  {
+    "name": "Cyprus",
+    "alpha2Code": "CY",
+    "capital": "Nicosia",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/cy.png"
+  },
+  {
+    "name": "Czech Republic",
+    "alpha2Code": "CZ",
+    "capital": "Prague",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/cz.png"
+  },
+  {
+    "name": "Democratic Republic of the Congo",
+    "alpha2Code": "CD",
+    "capital": "Kinshasa",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/cd.png"
+  },
+  {
+    "name": "Denmark",
+    "alpha2Code": "DK",
+    "capital": "Copenhagen",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/dk.png"
+  },
+  {
+    "name": "Djibouti",
+    "alpha2Code": "DJ",
+    "capital": "Djibouti",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/dj.png"
+  },
+  {
+    "name": "Dominican Republic",
+    "alpha2Code": "DO",
+    "capital": "Santo Domingo",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/do.png"
+  },
+  {
+    "name": "Ecuador",
+    "alpha2Code": "EC",
+    "capital": "Quito",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ec.png"
+  },
+  {
+    "name": "Egypt",
+    "alpha2Code": "EG",
+    "capital": "Cairo",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/eg.png"
+  },
+  {
+    "name": "El Salvador",
+    "alpha2Code": "SV",
+    "capital": "San Salvador",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/sv.png"
+  },
+  {
+    "name": "Estonia",
+    "alpha2Code": "EE",
+    "capital": "Tallinn",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ee.png"
+  },
+  {
+    "name": "Eswatini",
+    "alpha2Code": "SZ",
+    "capital": "Mbabane",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/sz.png"
+  },
+  {
+    "name": "Ethiopia",
+    "alpha2Code": "ET",
+    "capital": "Addis Ababa",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/et.png"
+  },
+  {
+    "name": "Fiji",
+    "alpha2Code": "FJ",
+    "capital": "Suva",
+    "region": "Oceania",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/fj.png"
+  },
+  {
+    "name": "Finland",
+    "alpha2Code": "FI",
+    "capital": "Helsinki",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/fi.png"
+  },
+  {
+    "name": "France",
+    "alpha2Code": "FR",
+    "capital": "Paris",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/fr.png"
+  },
+  {
+    "name": "Gabon",
+    "alpha2Code": "GA",
+    "capital": "Libreville",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ga.png"
+  },
+  {
+    "name": "Gambia",
+    "alpha2Code": "GM",
+    "capital": "Banjul",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/gm.png"
+  },
+  {
+    "name": "Georgia",
+    "alpha2Code": "GE",
+    "capital": "Tbilisi",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ge.png"
+  },
+  {
+    "name": "Germany",
+    "alpha2Code": "DE",
+    "capital": "Berlin",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/de.png"
+  },
+  {
+    "name": "Ghana",
+    "alpha2Code": "GH",
+    "capital": "Accra",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/gh.png"
+  },
+  {
+    "name": "Greece",
+    "alpha2Code": "GR",
+    "capital": "Athens",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/gr.png"
+  },
+  {
+    "name": "Guatemala",
+    "alpha2Code": "GT",
+    "capital": "Guatemala City",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/gt.png"
+  },
+  {
+    "name": "Guinea",
+    "alpha2Code": "GN",
+    "capital": "Conakry",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/gn.png"
+  },
+  {
+    "name": "Guinea-Bissau",
+    "alpha2Code": "GW",
+    "capital": "Bissau",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/gw.png"
+  },
+  {
+    "name": "Guyana",
+    "alpha2Code": "GY",
+    "capital": "Georgetown",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/gy.png"
+  },
+  {
+    "name": "Haiti",
+    "alpha2Code": "HT",
+    "capital": "Port-au-Prince",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ht.png"
+  },
+  {
+    "name": "Honduras",
+    "alpha2Code": "HN",
+    "capital": "Tegucigalpa",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/hn.png"
+  },
+  {
+    "name": "Hungary",
+    "alpha2Code": "HU",
+    "capital": "Budapest",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/hu.png"
+  },
+  {
+    "name": "Iceland",
+    "alpha2Code": "IS",
+    "capital": "Reykjavík",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/is.png"
+  },
+  {
+    "name": "India",
+    "alpha2Code": "IN",
+    "capital": "New Delhi",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/in.png"
+  },
+  {
+    "name": "Indonesia",
+    "alpha2Code": "ID",
+    "capital": "Jakarta",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/id.png"
+  },
+  {
+    "name": "Iran",
+    "alpha2Code": "IR",
+    "capital": "Tehran",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ir.png"
+  },
+  {
+    "name": "Iraq",
+    "alpha2Code": "IQ",
+    "capital": "Baghdad",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/iq.png"
+  },
+  {
+    "name": "Ireland",
+    "alpha2Code": "IE",
+    "capital": "Dublin",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ie.png"
+  },
+  {
+    "name": "Israel",
+    "alpha2Code": "IL",
+    "capital": "Jerusalem",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/il.png"
+  },
+  {
+    "name": "Italy",
+    "alpha2Code": "IT",
+    "capital": "Rome",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/it.png"
+  },
+  {
+    "name": "Ivory Coast",
+    "alpha2Code": "CI",
+    "capital": "Yamoussoukro",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ci.png"
+  },
+  {
+    "name": "Jamaica",
+    "alpha2Code": "JM",
+    "capital": "Kingston",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/jm.png"
+  },
+  {
+    "name": "Japan",
+    "alpha2Code": "JP",
+    "capital": "Tokyo",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/jp.png"
+  },
+  {
+    "name": "Jordan",
+    "alpha2Code": "JO",
+    "capital": "Amman",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/jo.png"
+  },
+  {
+    "name": "Kazakhstan",
+    "alpha2Code": "KZ",
+    "capital": "Nur-Sultan",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/kz.png"
+  },
+  {
+    "name": "Kenya",
+    "alpha2Code": "KE",
+    "capital": "Nairobi",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ke.png"
+  },
+  {
+    "name": "Kuwait",
+    "alpha2Code": "KW",
+    "capital": "Kuwait City",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/kw.png"
+  },
+  {
+    "name": "Kyrgyzstan",
+    "alpha2Code": "KG",
+    "capital": "Bishkek",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/kg.png"
+  },
+  {
+    "name": "Laos",
+    "alpha2Code": "LA",
+    "capital": "Vientiane",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/la.png"
+  },
+  {
+    "name": "Latvia",
+    "alpha2Code": "LV",
+    "capital": "Riga",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/lv.png"
+  },
+  {
+    "name": "Lebanon",
+    "alpha2Code": "LB",
+    "capital": "Beirut",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/lb.png"
+  },
+  {
+    "name": "Lesotho",
+    "alpha2Code": "LS",
+    "capital": "Maseru",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ls.png"
+  },
+  {
+    "name": "Liberia",
+    "alpha2Code": "LR",
+    "capital": "Monrovia",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/lr.png"
+  },
+  {
+    "name": "Libya",
+    "alpha2Code": "LY",
+    "capital": "Tripoli",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ly.png"
+  },
+  {
+    "name": "Lithuania",
+    "alpha2Code": "LT",
+    "capital": "Vilnius",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/lt.png"
+  },
+  {
+    "name": "Luxembourg",
+    "alpha2Code": "LU",
+    "capital": "Luxembourg",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/lu.png"
+  },
+  {
+    "name": "Madagascar",
+    "alpha2Code": "MG",
+    "capital": "Antananarivo",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/mg.png"
+  },
+  {
+    "name": "Malawi",
+    "alpha2Code": "MW",
+    "capital": "Lilongwe",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/mw.png"
+  },
+  {
+    "name": "Malaysia",
+    "alpha2Code": "MY",
+    "capital": "Kuala Lumpur",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/my.png"
+  },
+  {
+    "name": "Maldives",
+    "alpha2Code": "MV",
+    "capital": "Malé",
+    "region": "Asia",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/mv.png"
+  },
+  {
+    "name": "Mali",
+    "alpha2Code": "ML",
+    "capital": "Bamako",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/ml.png"
+  },
+  {
+    "name": "Malta",
+    "alpha2Code": "MT",
+    "capital": "Valletta",
+    "region": "Europe",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/mt.png"
+  },
+  {
+    "name": "Mauritania",
+    "alpha2Code": "MR",
+    "capital": "Nouakchott",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/mr.png"
+  },
+  {
+    "name": "Mauritius",
+    "alpha2Code": "MU",
+    "capital": "Port Louis",
+    "region": "Africa",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/mu.png"
+  },
+  {
+    "name": "Mexico",
+    "alpha2Code": "MX",
+    "capital": "Mexico City",
+    "region": "Americas",
+    "population": null,
+    "flag": "https://flagcdn.com/w320/mx.png"
+  }
+]
